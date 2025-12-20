@@ -3,7 +3,7 @@
 A promotional landing page for the Excursion app. Showcases a video/landscape hero, highlights features, and drives downloads.
 
 ## Demo
-- Live demo (update with your URL): https://benosho.github.io/excursion/
+- Live demo: https://benosho.github.io/excursion/
 
 ## Features
 - Video background hero or landscape hero image
