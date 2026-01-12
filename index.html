@@ -14,15 +14,21 @@
     </header>
 
     <section class="media-section">
-        <video autoplay muted loop poster="resources/images/excursion-still-image.jpg">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="resources/images/excursion-still-image.jpg" aria-label="Excursion app preview">
+            <source src="resources/videos/excursion.webm" type="video/webm">
             <source src="resources/videos/excursion.mp4" type="video/mp4">
-            Your browser does not support the video tag.
+            <track kind="captions" srclang="en" src="resources/videos/excursion.vtt" default>
+            Your browser does not support the video tag. View a still image <a href="resources/images/excursion-still-image.jpg">here</a> or download the video <a href="resources/videos/excursion.mp4">MP4</a>.
         </video>
+        <noscript>
+            <img src="resources/images/excursion-still-image.jpg" alt="Excursion app preview" class="landscape-img">
+        </noscript>
     </section>
 
-    <section class="info-section">
-        <h2 class="sub-title">Your personal travel guide</h2>
-        <p class="description">Excursion remembers places you like, and recommends new points of interest around you.</p>
+    <section class="info-section" role="region" aria-labelledby="info-heading">
+        <h2 id="info-heading" class="sub-title">Your personal travel guide</h2>
+        <p class="description">Excursion remembers places you like and recommends new points of interest around you.</p>
+        <p><a href="#" class="cta-link" aria-label="Learn more about Excursion">Learn more</a></p>
     </section>
 
     <section class="media-section">
